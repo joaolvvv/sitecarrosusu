@@ -1,0 +1,183 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Abhaya Libre", serif;
+  background: linear-gradient(to bottom, #000 30%, #0a0a0a 100%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Overlay dourado */
+.luxury-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at center, rgba(212,175,55,0.08) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Cabeçalho */
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0;
+  z-index: 2;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+}
+
+.logo {
+  width: 70px;
+  filter: drop-shadow(0 0 8px rgba(212,175,55,0.6));
+}
+
+.brand-name {
+  font-family: "Abhaya Libre", serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #d4af37;
+  letter-spacing: 1.5px;
+}
+
+/* Seção contato */
+.contact-section {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  z-index: 2;
+}
+
+.contact-box {
+  max-width: 600px;
+  width: 100%;
+  background: rgba(15, 15, 15, 0.85);
+  border: 1px solid rgba(212,175,55,0.3);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(212,175,55,0.2);
+  backdrop-filter: blur(10px);
+  animation: fadeUp 1s forwards;
+}
+
+.contact-box h2 {
+  font-size: 2.2rem;
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+/* Formulário */
+.contact-form .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #d4af37;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(212,175,55,0.3);
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 12px rgba(212,175,55,0.5);
+}
+
+/* Botão de luxo */
+.luxury-btn {
+  display: inline-block;
+  background: linear-gradient(45deg, #d4af37, #b4942c);
+  color: #000;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 14px 40px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 20px rgba(212,175,55,0.4);
+}
+
+.luxury-btn::before {
+  content: "";
+  position: absolute;
+  top: 0; left: -75%;
+  width: 50%; height: 100%;
+  background: rgba(255,255,255,0.6);
+  transform: skewX(-25deg);
+  transition: left 0.6s;
+}
+
+.luxury-btn:hover::before {
+  left: 130%;
+}
+
+.luxury-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(212,175,55,0.7);
+}
+
+/* Animação de entrada */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .contact-box {
+    padding: 30px 20px;
+  }
+  .contact-box h2 {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,129 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #000 70%, #111);
+  font-family: 'Fira Sans', sans-serif;
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 0;
+  background: rgba(0, 0, 0, 0.85);
+  border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.7));
+}
+
+/* Carro */
+.carro {
+  max-width: 650px;
+  width: 90%;
+  margin: 60px auto 20px;
+  filter: drop-shadow(0px 0px 35px rgba(255, 215, 0, 0.4));
+  transition: transform 0.5s ease;
+}
+
+.carro:hover {
+  transform: scale(1.03);
+}
+
+/* Botão de compra central */
+.btn-container {
+  margin: 20px 0 50px;
+}
+
+.btn-comprar {
+  display: inline-block;
+  padding: 18px 60px;
+  background: linear-gradient(135deg, #FFD700, #E6C200);
+  color: #000;
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-decoration: none;
+  border-radius: 50px;
+  border: 2px solid #FFD700;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6), 0 0 70px rgba(255, 215, 0, 0.4);
+  transition: all 0.4s ease-in-out;
+}
+
+.btn-comprar:hover {
+  background: linear-gradient(135deg, #FFE55C, #FFD700);
+  box-shadow: 0 0 40px rgba(255, 215, 0, 1), 0 0 100px rgba(255, 215, 0, 0.8);
+  transform: scale(1.07);
+}
+
+.btn-comprar:active {
+  transform: scale(0.96);
+}
+
+/* Descrição */
+.descricao {
+  max-width: 1000px;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+  font-family: 'Cinzel', serif;
+  font-weight: 500;
+}
+
+.destaque {
+  color: #FFD700;
+  font-weight: bold;
+}
+
+/* Vídeo */
+.video-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 80px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.3);
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .descricao {
+    font-size: 1rem;
+  }
+  .btn-comprar {
+    font-size: 18px;
+    padding: 14px 40px;
+  }
+}
